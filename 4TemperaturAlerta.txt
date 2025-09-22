@@ -1,0 +1,18 @@
+Algoritmo TemperaturAlerta
+	
+	Definir Temperatura Como Real
+	Definir UmbralAlerta Como Entero
+	
+	UmbralAlerta <- 40
+	
+	Escribir "Sensor de temperatura con umbral de alerta"
+	Escribir "Escriba la temperatura actual en °C"
+	Leer Temperatura
+	
+	Si Temperatura <= UmbralAlerta
+		Escribir "La temperatura es normal"
+	SiNo
+		Escribir "ALERTA.. La temperatura supera el umbral"
+	FinSi
+	
+FinAlgoritmo

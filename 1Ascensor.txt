@@ -1,0 +1,20 @@
+Algoritmo Ascensor
+	definir piso, pisoactual Como Entero
+	
+	pisoactual <- 1
+	
+	escribir "Bienvenido"
+	escribir "seleccione el piso al que desea ir (1 al 10)"
+	leer piso
+	
+	si piso >= 1 y piso <= 10 entonces 
+		escribir "subiendo al piso deseado"
+		escribir "llegaste al piso " piso
+		pisoactual <- piso
+		
+	SiNo
+		escribir "ERROR ? el piso ingresado no es valido"
+
+	FinSi
+	
+FinAlgoritmo

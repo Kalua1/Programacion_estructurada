@@ -1,0 +1,30 @@
+Algoritmo AsistenteNutricionistaIMC
+	Definir peso, altura, imc Como Real
+	Definir categoria Como Cadena
+	
+	Escribir "Asistente Nutricionista - Calculadora de IMC"
+	
+	Escribir "Ingrese su peso en kilogramos: "
+	Leer peso
+	Escribir "Ingrese su altura en metros: "
+	Leer altura
+	
+	imc <- peso / (altura * altura)
+	
+	Si imc < 18.5 Entonces
+		categoria <- "Bajo peso"
+	SiNo
+		Si imc < 24.9 Entonces
+			categoria <- "Peso normal"
+		SiNo
+			Si imc < 29.9 Entonces
+				categoria <- "Sobrepeso"
+			SiNo
+				categoria <- "Obesidad"
+			FinSi
+		FinSi
+	FinSi
+	
+	Escribir "Su IMC es: ", imc
+	Escribir "Categoría: ", categoria
+FinProceso

@@ -1,0 +1,38 @@
+Algoritmo ClasificacionCampeonato
+	
+	Definir equipo1, equipo2 Como Cadena
+	Definir puntos1, puntos2 Como Entero
+	Definir resultado Como Cadena
+	
+	puntos1 <- 0
+	puntos2 <- 0
+	
+	Escribir "sistema de clasificacion campeonato"
+	
+	Escribir "Ingrese el nombre del Equipo 1:"
+	Leer equipo1
+	Escribir "Ingrese el nombre del Equipo 2:"
+	Leer equipo2
+	
+	Escribir "Ingrese el resultado del partido (ganado, perdido o empatado) para el equipo 1:"
+	Leer resultado
+	
+	Segun resultado Hacer
+		"ganado":
+			puntos1 <- puntos1 + 3
+			puntos2 <- puntos2 + 0
+		"perdido":
+			puntos1 <- puntos1 + 0
+			puntos2 <- puntos2 + 3
+		"empatado":
+			puntos1 <- puntos1 + 1
+			puntos2 <- puntos2 + 1
+		De Otro Modo:
+			Escribir "Resultado invalidao Debe ser ganado perdido o empatado"
+	FinSegun
+	
+	Escribir ""
+	Escribir "lasificacion actual:"
+	Escribir equipo1, ": ", puntos1, " puntos"
+	Escribir equipo2, ": ", puntos2, " puntos"
+FinProceso

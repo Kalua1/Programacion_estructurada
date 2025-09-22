@@ -1,0 +1,14 @@
+SAlgoritmo Sensor_de_temperatura
+	
+	Definir Temperatura Como Real
+	
+	Escribir "Bienvenido al sensor de temperatura"
+	Escribir "Ingrese la temperatura actual en °C"
+	leer Temperatura
+	
+	Si Temperatura >= 18 y Temperatura <= 25
+		Escribir "La temperatura es adecuada, " Temperatura "°C"
+	SiNo
+		Escribir "La temperatura esta fuera del rango deseado (18 °C - 25°C"
+	FinSi	
+FinAlgoritmo

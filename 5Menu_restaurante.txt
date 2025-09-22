@@ -1,0 +1,55 @@
+Algoritmo Menu_restaurante
+	
+	definir opcion, metodopago como cadena 
+	definir total, precio como real
+	definir continuar Como Caracter
+	
+	total <- 0
+	
+	escribir "bienvenido al restaurante pollos hermanos"
+	escribir "menu:"
+	escribir "1. salchipapa = 20000"
+	escribir "2. hamburguesa = 15000"
+	escribir "3. perro = 10000"
+	escribir "4. sandwich = 5000"
+	
+	
+	escribir "seleccione una opcion (1-4)" 
+	leer opcion 
+	segun opcion hacer 
+		
+		"1":
+			precio <- 20000
+		"2":
+			precio <- 15000
+		"3":
+			precio <- 10000
+		"4":
+			precio <- 5000
+		de otro modo:
+			escribir "opcion invalida"
+			precio <- 0
+	FinSegun
+	
+	total <- total + precio 
+	
+	
+	escribir "metodos de pago"
+	escribir "1. efectivo (10% descuento)"
+	escribir "2. tarjeta de credito (5% descuento)"
+	
+	escribir "seleccione un metodo de pago"
+	leer metodopago 
+	
+	segun metodopago hacer
+		"1":
+			total <- total - (total * 0.10)
+		"2":
+			total <- total - (total * 0.05)
+			
+		De Otro Modo:
+			escribir "metodo no valido, no aplica descuento"
+	FinSegun
+	
+	escribir "el valor total a pagar es: $" total
+FinAlgoritmo

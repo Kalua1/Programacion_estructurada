@@ -1,0 +1,25 @@
+Proceso AsistenteVirtualCine
+	Definir edad Como Entero
+	Definir recomendacion Como Cadena
+	
+	Escribir "Bienvenido al Asistente Virtual de Cine"
+	
+	Escribir "Por favor, ingrese su edad: "
+	Leer edad
+	
+	Si edad < 7 Entonces
+		recomendacion <- "Peliculas animadas y educativas aptas para todas las edades"
+	SiNo
+		Si edad <= 17 Entonces
+			recomendacion <- "Peliculas familiares: animaciones, aventuras y comedias familiares"
+		SiNo
+			Si edad <= 30 Entonces
+				recomendacion <- "Peliculas de accion, drama, comedia y ciencia ficcon"
+			SiNo
+				recomendacion <- "Peliculas clasicas y dramas de interes general"
+			FinSi
+		FinSi
+	FinSi
+	
+	Escribir "Su recomendación es: ", recomendacion
+FinProceso

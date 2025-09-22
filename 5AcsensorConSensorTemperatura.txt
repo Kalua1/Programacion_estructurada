@@ -1,0 +1,27 @@
+Algoritmo AcsensorConSensorTemperatura
+	
+	Definir Piso, PisoActual Como Entero
+	Definir Temperatura Como Real
+	
+	PisoActual  <- 1
+	
+	Escribir "Bienvenido al ascensor con control de temperatura"
+	Escribir "ingrese la temperatura actual en °C"
+	leer Temperatura
+	
+	Si Temperatura >= 18 y Temperatura <= 25
+		Escribir "La temperatura es adecuada, " Temperatura "°C"
+		Escribir "Selecione el piso al que desea ir (1-10)"
+		leer Piso
+		Si piso >= 1 Entonces
+			Escribir "Subiendo.. al... piso...", piso
+			Escribir "Llegaste al piso..", piso
+			PisoActual <- piso
+		SiNo
+			Escribir "ERROR. el piso ingresado no es valido"
+		FinSi
+	SiNo
+		Escribir "La temperatura no es adecuada, el ascensor no puede moverse hasta que la temperatura este entre 18°C y 25°C"
+		FinSi
+	
+FinAlgoritmo

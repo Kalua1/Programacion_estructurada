@@ -1,0 +1,27 @@
+Algoritmo Asensor_con_peso
+	
+	definir peso, piso, pisoActual Como Entero
+	definir limitePeso Como Entero
+	
+	limitePeso <- 300
+	pisoActual <- 1
+	
+	escribir "Bienvenido al ascensor con control de peso"
+	escribir "peso maximo permitido: ", limitePeso, "kg"
+	escribir "ingrese su peso en kg"
+	leer peso
+	
+	si peso <= limitePeso
+		Escribir "ingrese el piso al que desea ir (1-10)"
+		leer piso
+		si piso >= 1 y piso <= 10 Entonces
+			Escribir "subiendo al piso deseado"
+			Escribir "has llegado al piso" piso
+			pisoActual <- piso
+		SiNo
+			Escribir "ERROR ? El piso ingresado no es valido"
+		FinSi
+	SiNo
+		Escribir "El ascensor esta sobrecargado. Peso maximo" limitePeso "kg"
+	FinSi
+FinAlgoritmo
